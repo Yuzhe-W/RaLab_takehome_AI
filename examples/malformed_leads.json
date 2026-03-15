@@ -1,0 +1,15 @@
+{
+  "run_id": "bad-run-001",
+  "batch_name": "bad-batch",
+  "operator_goal": "prioritize follow-up",
+  "max_actions_per_lead": 0,
+  "leads": [
+    {
+      "company_name": "Broken Co",
+      "source": "cold_call",
+      "employee_count": "many",
+      "notes": []
+    }
+  ]
+}
+

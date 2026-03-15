@@ -1,0 +1,101 @@
+{
+  "run_id": "demo-run-001",
+  "batch_name": "march-inbound-priority",
+  "operator_goal": "prioritize follow-up",
+  "max_actions_per_lead": 3,
+  "leads": [
+    {
+      "lead_id": "L-1001",
+      "company_name": "Northstar AI",
+      "contact_name": "Jules Martinez",
+      "email": "jules@northstar.ai",
+      "title": "VP Operations",
+      "source": "web_form",
+      "employee_count": 240,
+      "industry": "Software",
+      "annual_revenue_band": "10M-50M",
+      "country": "USA",
+      "notes": [
+        "Requested a demo and pricing this quarter.",
+        "Mentioned an urgent security review requirement."
+      ],
+      "last_activity_at": "2026-03-13T11:30:00Z",
+      "opportunity_stage": "demo_requested",
+      "amount": 48000
+    },
+    {
+      "lead_id": "L-1002",
+      "company_name": "Maple Health",
+      "contact_name": "Amina Chen",
+      "email": "amina@maplehealth.com",
+      "title": "Director of Revenue Operations",
+      "source": "referral",
+      "employee_count": 85,
+      "industry": "Healthcare",
+      "annual_revenue_band": "50M-250M",
+      "country": "USA",
+      "notes": [
+        "Referral from existing customer.",
+        "Evaluation likely starts this quarter."
+      ],
+      "last_activity_at": "2026-03-12T09:00:00Z",
+      "opportunity_stage": "qualification",
+      "amount": 32000
+    },
+    {
+      "lead_id": "L-1003",
+      "company_name": "BluePeak Logistics",
+      "contact_name": "Nora Singh",
+      "email": null,
+      "title": "Operations Manager",
+      "source": "event",
+      "employee_count": 1200,
+      "industry": "Logistics",
+      "annual_revenue_band": "250M+",
+      "country": "USA",
+      "notes": [
+        "Good booth conversation but budget may be tight.",
+        "Competitor already in late-stage review."
+      ],
+      "last_activity_at": "2026-03-11T16:15:00Z",
+      "opportunity_stage": "discovery",
+      "amount": 18000
+    },
+    {
+      "lead_id": "L-1004",
+      "company_name": "SeedSpark",
+      "contact_name": "Leo Carter",
+      "email": "leo@seedspark.io",
+      "title": "Founder",
+      "source": "inbound_email",
+      "employee_count": 18,
+      "industry": "AI",
+      "annual_revenue_band": "1M-10M",
+      "country": "Canada",
+      "notes": [
+        "Asked about automation workflows and pricing.",
+        "Timeline is likely next year after current build cycle."
+      ],
+      "last_activity_at": "2026-03-10T13:20:00Z",
+      "opportunity_stage": "qualification",
+      "amount": 9000
+    },
+    {
+      "lead_id": "L-1005",
+      "company_name": "Harbor Retail",
+      "contact_name": null,
+      "email": null,
+      "title": null,
+      "source": "other",
+      "employee_count": null,
+      "industry": null,
+      "annual_revenue_band": null,
+      "country": "USA",
+      "notes": [],
+      "last_activity_at": null,
+      "opportunity_stage": null,
+      "amount": null
+    }
+  ]
+}
+
